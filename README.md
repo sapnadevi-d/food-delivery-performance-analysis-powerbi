@@ -18,11 +18,11 @@ This analysis focuses on uncovering key business patterns and operational trends
   - [Delivery Performance](#-delivery-performance)  
   - [Payment Method Distribution](#-payment-method-distribution)  
   - [Basket Size Analysis](#-basket-size-analysis)  
+  -[Slicers](#-slicers)
 - [Recommendations](#-recommendations)  
 - [Business Impact](#-business-impact)  
 - [Dashboard Preview](#-dashboard-preview)  
 - [Author & Contact](#-author--contact)  
-
 ---
 
 ## 📌 Overview
@@ -143,14 +143,18 @@ This enables data-driven decision-making for business growth.
 
 - Online payments account for approximately **73%**  
 - Suggests strong digital payment adoption  
-- Recommendation: Improve checkout experience to increase conversions  
+- Recommendation: Improve onilne checkout experience to increase conversions  
 
 ---
 
 ### 🧺 Basket Size Analysis
 
 - Average basket size: **~5.5 items per order**  
-- Indicates strong multi-item purchasing behavior  
+- Indicates strong multi-item purchasing behavior 
+--- 
+
+### Slicers 
+- Slicers have been added for Month, Member Type, and Restaurant Type, enabling more detailed and interactive analysis of the data.
 
 ---
 
