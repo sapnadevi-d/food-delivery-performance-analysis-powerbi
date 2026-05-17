@@ -18,7 +18,7 @@ This analysis focuses on uncovering key business patterns and operational trends
   - [Delivery Performance](#-delivery-performance)  
   - [Payment Method Distribution](#-payment-method-distribution)  
   - [Basket Size Analysis](#-basket-size-analysis)  
-  -[Slicers](#-slicers)
+  - [Slicers](#-slicers)
 - [Recommendations](#-recommendations)  
 - [Business Impact](#-business-impact)  
 - [Dashboard Preview](#-dashboard-preview)  
@@ -152,8 +152,7 @@ This enables data-driven decision-making for business growth.
 - Average basket size: **~5.5 items per order**  
 - Indicates strong multi-item purchasing behavior 
 --- 
-
-### Slicers 
+### 📊 Slicers
 - Slicers have been added for Month, Member Type, and Restaurant Type, enabling more detailed and interactive analysis of the data.
 
 ---
