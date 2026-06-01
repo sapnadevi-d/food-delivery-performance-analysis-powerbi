@@ -21,7 +21,8 @@ This analysis focuses on uncovering key business patterns and operational trends
   - [Slicers](#-slicers)
 - [Recommendations](#-recommendations)  
 - [Business Impact](#-business-impact)  
-- [Dashboard Preview](#-dashboard-preview)  
+- [Dashboard Preview](#-dashboard-preview)
+- [Author and Contact](#author-and-contact)
 
 ---
 
