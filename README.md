@@ -22,7 +22,7 @@ This analysis focuses on uncovering key business patterns and operational trends
 - [Recommendations](#-recommendations)  
 - [Business Impact](#-business-impact)  
 - [Dashboard Preview](#-dashboard-preview)  
-- [Author and Contact](#-author-and-contact)   
+
 ---
 
 ## 📌 Overview
